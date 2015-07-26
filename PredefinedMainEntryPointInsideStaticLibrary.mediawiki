@@ -16,6 +16,19 @@ https://en.wikipedia.org/wiki/Static_library#Linking_and_loading
 
 
 
+===External Linkage===
+
+If the name has external linkage, the entity that name denotes may be referred to from another translation unit using a distinct declaration for that same name, and from other scopes within the same translation unit using distinct declarations
+
+http://www.gnu.org/software/gnu-c-manual/gnu-c-manual.html
+
+extern is useful for declaring variables that you want to be visible to all source files that are linked into your project
+
+A declared object can be visible only within a particular function, or within a particular file, or may be visible to an entire set of files by way of including header files and using extern declarations
+
+https://en.wikipedia.org/wiki/Linkage_%28software%29
+
+
 
 
 ===Project Layout===
