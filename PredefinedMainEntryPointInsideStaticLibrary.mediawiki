@@ -1,4 +1,4 @@
-Note: extern declarations was ommited by githib parsers check page in edit mode to see the source
+Note: extern declarations was skipped by github mediawiki markup parsers, open edit mode to see the full source code
 
 
 
