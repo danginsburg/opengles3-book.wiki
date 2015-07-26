@@ -1,3 +1,7 @@
+Note: extern declarations was ommited by githib parsers check page in edit mode to see the source
+
+
+
 ==Predefined Main Entry Point Inside Static Library==
 
 
