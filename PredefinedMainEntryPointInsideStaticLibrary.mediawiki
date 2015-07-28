@@ -49,12 +49,14 @@ http://www.gnu.org/software/gnu-c-manual/gnu-c-manual.html
 
 One of our example static library translation units where main entry point was predefined
 
- extern void foo();
- 
- int main(){
+<code lang=cpp>
+extern void foo(); 
+
+int main(){
  	foo();
  	return 0;
- }
+}
+</code>
  
 This is how main & extern are realy defined in gles-book framework
 
