@@ -49,7 +49,7 @@ http://www.gnu.org/software/gnu-c-manual/gnu-c-manual.html
 
 One of our example static library translation units where main entry point was predefined
 
-<code lang="cpp">
+<code>
 extern void foo(); 
 
 int main(){
